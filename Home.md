@@ -1,0 +1,10 @@
+You can setup scripts by the following commands.
+
+    $ cd ~/bin  # or another
+    $ wget https://github.com/leorge/scripts/raw/master/setup
+    $ bash setup
+
+You can update scripts by the following commands.
+
+    $ cd ~/bin/scripts
+    $ bash setup
