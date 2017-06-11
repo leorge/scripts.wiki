@@ -8,3 +8,5 @@ You can update them by the following procedure.
 
     $ cd ~/bin/scripts
     $ bash setup
+
+[Google site](https://sites.google.com/site/qmisort/welcome)
