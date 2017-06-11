@@ -10,6 +10,6 @@ You can update them by the following procedure.
     $ bash setup
 
 Links :
-[Google site](https://sites.google.com/site/qmisort/welcome),
+[My google site](https://sites.google.com/site/qmisort/welcome),
 [Data sequence generator](https://github.com/leorge/data.git),
 [QMI sort](https://github.com/leorge/qmisort.git)
