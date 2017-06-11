@@ -1,4 +1,4 @@
-You can setup my scripts by the following commands.
+You may setup my scripts by the following commands.
 
     $ cd ~/bin     # or another
     $ wget https://github.com/leorge/scripts/raw/master/setup
