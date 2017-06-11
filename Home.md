@@ -1,8 +1,8 @@
 You can setup my scripts by the following commands.
 
-    $ cd ~/bin  # or another
+    $ cd ~/bin     # or another
     $ wget https://github.com/leorge/scripts/raw/master/setup
-    $ bash setup
+    $ bash setup   # Copy my scripts to $HOME/bin
 
 You can update them by the following commands.
 
