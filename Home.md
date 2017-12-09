@@ -4,7 +4,4 @@ You can setup my scripts by the following commands.
     $ bash setup   # adding sub-directory scripts/ to the $PATH.
     $ logout
 
-Links :  
-* [My google site](https://sites.google.com/site/qmisort/welcome)  
-* [Data sequence generator](https://github.com/leorge/data.git)  
-* [QMI sort](https://github.com/leorge/qmisort.git)
+[Make a workdisk on linux](https://sites.google.com/site/qmisort/qmisort/evaluate/make-a-workdisk)
